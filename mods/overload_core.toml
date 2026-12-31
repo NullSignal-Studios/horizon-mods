@@ -19,6 +19,13 @@ categories = ["utility", "management", "server"]
 tags = ["server-core", "economy", "permissions", "protection", "map", "ai", "mcp", "sqlite", "rust"]
 
 [[versions]]
+version = "1.4.1"
+published = "2026-12-31"
+game = "26.4.1"
+file = "overload_core-1.4.1.hmod"
+sha256 = "b94cdf463ba38e843d614e40dd858c62a15a9ece1c716b53c9179bc9010d216c"
+changelog = "v1.4.1: reviewer fixes — inlined web_index.html into web.rs (no external HTML dependency), documented 12-hour GitHub update check and /overload update command."
+[[versions]]
 version = "1.4.0"
 published = "2026-12-30"
 game = "26.4.1"
